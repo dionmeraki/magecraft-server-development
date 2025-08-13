@@ -1,0 +1,634 @@
+quest-progress:
+  cutting2p1:
+    started: false
+    started-date: 1753128805921
+    completed: true
+    completed-before: true
+    completion-date: 1753128805921
+    task-progress:
+      blockbreak:
+        completed: false
+  explorer1p1:
+    started: false
+    started-date: 1753129516483
+    completed: true
+    completed-before: true
+    completion-date: 1753129516483
+    task-progress:
+      walking:
+        completed: false
+  explorer8p1:
+    started: false
+    started-date: 1753130015970
+    completed: true
+    completed-before: true
+    completion-date: 1753130015970
+    task-progress:
+      walking:
+        completed: false
+  explorer1p2:
+    started: false
+    started-date: 1753130063211
+    completed: true
+    completed-before: true
+    completion-date: 1753130063211
+    task-progress:
+      walking:
+        completed: false
+  explorer3p1:
+    started: false
+    started-date: 1753129854873
+    completed: true
+    completed-before: true
+    completion-date: 1753129854873
+    task-progress:
+      walking:
+        completed: false
+  explorer3p2:
+    started: false
+    started-date: 1753193854240
+    completed: true
+    completed-before: true
+    completion-date: 1753193854240
+    task-progress:
+      walking:
+        completed: false
+  explorer8p2:
+    started: false
+    started-date: 1753131636633
+    completed: true
+    completed-before: true
+    completion-date: 1753131636633
+    task-progress:
+      walking:
+        completed: false
+  explorer1p3:
+    started: false
+    started-date: 1753136286486
+    completed: true
+    completed-before: true
+    completion-date: 1753136286486
+    task-progress:
+      walking:
+        completed: false
+  explorer1p4:
+    started: false
+    started-date: 1753141836940
+    completed: true
+    completed-before: true
+    completion-date: 1753141836940
+    task-progress:
+      walking:
+        completed: false
+  explorer1p5:
+    started: false
+    started-date: 1753197136855
+    completed: true
+    completed-before: true
+    completion-date: 1753197136855
+    task-progress:
+      walking:
+        completed: false
+  explorer1p6:
+    started: false
+    started-date: 1753442978939
+    completed: true
+    completed-before: true
+    completion-date: 1753442978939
+    task-progress:
+      walking:
+        completed: false
+  explorer3p3:
+    started: false
+    started-date: 1753813621019
+    completed: true
+    completed-before: true
+    completion-date: 1753813621019
+    task-progress:
+      walking:
+        completed: false
+  explorer8p3:
+    started: false
+    started-date: 1753204904819
+    completed: true
+    completed-before: true
+    completion-date: 1753204904819
+    task-progress:
+      walking:
+        completed: false
+  cutting12p1:
+    started: false
+    started-date: 1753205077527
+    completed: true
+    completed-before: true
+    completion-date: 1753205077527
+    task-progress:
+      blockbreak:
+        completed: false
+  cutting1p1:
+    started: false
+    started-date: 1753205316773
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      blockbreak:
+        completed: false
+  hunter17p1:
+    started: false
+    started-date: 1753205349229
+    completed: true
+    completed-before: true
+    completion-date: 1753205349229
+    task-progress:
+      hunter:
+        completed: false
+  hunter17p2:
+    started: false
+    started-date: 1753205554769
+    completed: true
+    completed-before: true
+    completion-date: 1753205554769
+    task-progress:
+      hunter:
+        completed: false
+  cutting3p1:
+    started: false
+    started-date: 1753207559635
+    completed: true
+    completed-before: true
+    completion-date: 1753207559635
+    task-progress:
+      blockbreak:
+        completed: false
+  explorer8p4:
+    started: false
+    started-date: 1753310635390
+    completed: true
+    completed-before: true
+    completion-date: 1753310635390
+    task-progress:
+      walking:
+        completed: false
+  explorer7p1:
+    started: false
+    started-date: 1753310816990
+    completed: true
+    completed-before: true
+    completion-date: 1753310816990
+    task-progress:
+      walking:
+        completed: false
+  explorer7p3:
+    started: false
+    started-date: 1753359757213
+    completed: true
+    completed-before: true
+    completion-date: 1753359757213
+    task-progress:
+      walking:
+        completed: false
+  explorer7p2:
+    started: false
+    started-date: 1753358068312
+    completed: true
+    completed-before: true
+    completion-date: 1753358068313
+    task-progress:
+      walking:
+        completed: false
+  explorer8p5:
+    started: false
+    started-date: 1753443679058
+    completed: true
+    completed-before: true
+    completion-date: 1753443679058
+    task-progress:
+      walking:
+        completed: false
+  hunter17p4:
+    started: false
+    started-date: 1753446617217
+    completed: true
+    completed-before: true
+    completion-date: 1753446617217
+    task-progress:
+      hunter:
+        completed: false
+  hunter17p3:
+    started: false
+    started-date: 1753445784417
+    completed: true
+    completed-before: true
+    completion-date: 1753445784417
+    task-progress:
+      hunter:
+        completed: false
+  farming9p2:
+    started: false
+    started-date: 1753468653901
+    completed: true
+    completed-before: true
+    completion-date: 1753468653901
+    task-progress:
+      farming:
+        completed: false
+  farming9p1:
+    started: false
+    started-date: 1753468616084
+    completed: true
+    completed-before: true
+    completion-date: 1753468616084
+    task-progress:
+      farming:
+        completed: false
+  hunter12p1:
+    started: false
+    started-date: 1753468268294
+    completed: true
+    completed-before: true
+    completion-date: 1753468268294
+    task-progress:
+      hunter:
+        completed: false
+  farming9p3:
+    started: false
+    started-date: 1753476317100
+    completed: true
+    completed-before: true
+    completion-date: 1753476317100
+    task-progress:
+      farming:
+        completed: false
+  farming5p1:
+    started: false
+    started-date: 1753474552175
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      farming:
+        completed: false
+  cutting5p1:
+    started: false
+    started-date: 1753475122184
+    completed: true
+    completed-before: true
+    completion-date: 1753475122184
+    task-progress:
+      blockbreak:
+        completed: false
+  cutting5p2:
+    started: false
+    started-date: 1753811185887
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      blockbreak:
+        completed: false
+  farming9p4:
+    started: false
+    started-date: 1753812206419
+    completed: true
+    completed-before: true
+    completion-date: 1753812206419
+    task-progress:
+      farming:
+        completed: false
+  mining1p1:
+    started: false
+    started-date: 1753812705369
+    completed: true
+    completed-before: true
+    completion-date: 1753812705369
+    task-progress:
+      mining:
+        completed: false
+  farming8p1:
+    started: false
+    started-date: 1753812495869
+    completed: true
+    completed-before: true
+    completion-date: 1753812495869
+    task-progress:
+      farming:
+        completed: false
+  farming8p2:
+    started: false
+    started-date: 1753812518969
+    completed: true
+    completed-before: true
+    completion-date: 1753812518969
+    task-progress:
+      farming:
+        completed: false
+  mining12p1:
+    started: false
+    started-date: 1753812488008
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      mining:
+        completed: false
+  mining2p1:
+    started: false
+    started-date: 1753812737819
+    completed: true
+    completed-before: true
+    completion-date: 1753812737819
+    task-progress:
+      mining:
+        completed: false
+  mining3p1:
+    started: false
+    started-date: 1753812825769
+    completed: true
+    completed-before: true
+    completion-date: 1753812825769
+    task-progress:
+      mining:
+        completed: false
+  mining4p1:
+    started: false
+    started-date: 1753815700993
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      mining:
+        completed: false
+  mining1p3:
+    started: false
+    started-date: 1753814819669
+    completed: true
+    completed-before: true
+    completion-date: 1753814819669
+    task-progress:
+      mining:
+        completed: false
+  mining1p2:
+    started: false
+    started-date: 1753812868569
+    completed: true
+    completed-before: true
+    completion-date: 1753812868569
+    task-progress:
+      mining:
+        completed: false
+  mining2p2:
+    started: false
+    started-date: 1753812975819
+    completed: true
+    completed-before: true
+    completion-date: 1753812975819
+    task-progress:
+      mining:
+        completed: false
+  mining3p2:
+    started: false
+    started-date: 1753813893169
+    completed: true
+    completed-before: true
+    completion-date: 1753813893169
+    task-progress:
+      mining:
+        completed: false
+  mining2p4:
+    started: false
+    started-date: 1753815106875
+    completed: true
+    completed-before: true
+    completion-date: 1753815106875
+    task-progress:
+      mining:
+        completed: false
+  mining2p3:
+    started: false
+    started-date: 1753814011069
+    completed: true
+    completed-before: true
+    completion-date: 1753814011069
+    task-progress:
+      mining:
+        completed: false
+  mining3p3:
+    started: false
+    started-date: 1753815271169
+    completed: true
+    completed-before: true
+    completion-date: 1753815271169
+    task-progress:
+      mining:
+        completed: false
+  mining5p1:
+    started: false
+    started-date: 1753815609742
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      mining:
+        completed: false
+  mining15p1:
+    started: false
+    started-date: 1753815657819
+    completed: true
+    completed-before: true
+    completion-date: 1753815657819
+    task-progress:
+      mining:
+        completed: false
+  mining6p1:
+    started: false
+    started-date: 1753815559892
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      mining:
+        completed: false
+  mining17p1:
+    started: false
+    started-date: 1753815790819
+    completed: true
+    completed-before: true
+    completion-date: 1753815790819
+    task-progress:
+      mining:
+        completed: false
+  mining13p1:
+    started: false
+    started-date: 1753816653219
+    completed: true
+    completed-before: true
+    completion-date: 1753816653219
+    task-progress:
+      mining:
+        completed: false
+  mining14p1:
+    started: false
+    started-date: 1753816180719
+    completed: true
+    completed-before: true
+    completion-date: 1753816180719
+    task-progress:
+      mining:
+        completed: false
+  mining15p2:
+    started: false
+    started-date: 1753816322969
+    completed: true
+    completed-before: true
+    completion-date: 1753816322969
+    task-progress:
+      mining:
+        completed: false
+  mining15p3:
+    started: false
+    started-date: 1753817047719
+    completed: true
+    completed-before: true
+    completion-date: 1753817047719
+    task-progress:
+      mining:
+        completed: false
+  mining17p2:
+    started: false
+    started-date: 1753967936653
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      mining:
+        completed: false
+  mining2p5:
+    started: false
+    started-date: 1753819259119
+    completed: true
+    completed-before: true
+    completion-date: 1753819259119
+    task-progress:
+      mining:
+        completed: false
+  mining2p6:
+    started: false
+    started-date: 1753988729315
+    completed: true
+    completed-before: true
+    completion-date: 1753988729315
+    task-progress:
+      mining:
+        completed: false
+  fishing3p1:
+    started: false
+    started-date: 1753906151159
+    completed: true
+    completed-before: true
+    completion-date: 1753906151159
+    task-progress:
+      fishing:
+        completed: false
+  fishing3p2:
+    started: false
+    started-date: 1753960196653
+    completed: true
+    completed-before: true
+    completion-date: 1753960196653
+    task-progress:
+      fishing:
+        completed: false
+  fishing4p1:
+    started: false
+    started-date: 1753967921916
+    completed: true
+    completed-before: true
+    completion-date: 1753967921916
+    task-progress:
+      fishing:
+        completed: false
+  fishing3p3:
+    started: false
+    started-date: 1754060727394
+    completed: true
+    completed-before: true
+    completion-date: 1754060727394
+    task-progress:
+      fishing:
+        completed: false
+  fishing4p2:
+    started: false
+    started-date: 1753968926916
+    completed: true
+    completed-before: true
+    completion-date: 1753968926916
+    task-progress:
+      fishing:
+        completed: false
+  fishing4p3:
+    started: false
+    started-date: 1754059562093
+    completed: true
+    completed-before: true
+    completion-date: 1754059562093
+    task-progress:
+      fishing:
+        completed: false
+  fishing4p4:
+    started: false
+    started-date: 1754061684743
+    completed: true
+    completed-before: true
+    completion-date: 1754061684743
+    task-progress:
+      fishing:
+        completed: false
+  fishing3p4:
+    started: false
+    started-date: 1754067204144
+    completed: true
+    completed-before: true
+    completion-date: 1754067204144
+    task-progress:
+      fishing:
+        completed: false
+  fishing4p5:
+    started: false
+    started-date: 1754068515843
+    completed: true
+    completed-before: true
+    completion-date: 1754068515843
+    task-progress:
+      fishing:
+        completed: false
+  fishing3p5:
+    started: true
+    started-date: 1754067215640
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      fishing:
+        completed: false
+        progress: 62
+  fishing4p6:
+    started: true
+    started-date: 1754068526683
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      fishing:
+        completed: false
+        progress: 109
+  fishing2p1:
+    started: true
+    started-date: 1754673696919
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      fishing:
+        completed: false
+        progress: 1

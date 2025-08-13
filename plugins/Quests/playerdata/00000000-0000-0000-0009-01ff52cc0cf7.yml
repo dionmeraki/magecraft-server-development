@@ -1,0 +1,20 @@
+quest-progress:
+  building1p1:
+    started: false
+    started-date: 1753914182859
+    completed: true
+    completed-before: true
+    completion-date: 1753914182859
+    task-progress:
+      blockplace:
+        completed: false
+  building1p2:
+    started: true
+    started-date: 1753914362304
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      blockplace:
+        completed: false
+        progress: 242

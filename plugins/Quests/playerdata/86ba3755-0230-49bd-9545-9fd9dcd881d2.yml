@@ -1,0 +1,28 @@
+quest-progress:
+  explorer1p1:
+    started: false
+    started-date: 1754355982429
+    completed: true
+    completed-before: true
+    completion-date: 1754355982429
+    task-progress:
+      walking:
+        completed: false
+  explorer2p1:
+    started: false
+    started-date: 1754356112579
+    completed: true
+    completed-before: true
+    completion-date: 1754356112579
+    task-progress:
+      walking:
+        completed: false
+  explorer2p2:
+    started: false
+    started-date: 1754357260829
+    completed: true
+    completed-before: true
+    completion-date: 1754357260829
+    task-progress:
+      walking:
+        completed: false

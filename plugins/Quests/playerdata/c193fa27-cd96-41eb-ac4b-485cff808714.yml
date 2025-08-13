@@ -1,0 +1,172 @@
+quest-progress:
+  hunter18p1:
+    started: false
+    started-date: 1753127489873
+    completed: true
+    completed-before: true
+    completion-date: 1753127489873
+    task-progress:
+      hunter:
+        completed: false
+  mining3p1:
+    started: false
+    started-date: 1753208278516
+    completed: true
+    completed-before: true
+    completion-date: 1753208278516
+    task-progress:
+      mining:
+        completed: false
+  mining1p3:
+    started: false
+    started-date: 1753212260508
+    completed: true
+    completed-before: true
+    completion-date: 1753212260508
+    task-progress:
+      mining:
+        completed: false
+  mining1p1:
+    started: false
+    started-date: 1753207975946
+    completed: true
+    completed-before: true
+    completion-date: 1753207975946
+    task-progress:
+      mining:
+        completed: false
+  mining1p2:
+    started: false
+    started-date: 1753208055854
+    completed: true
+    completed-before: true
+    completion-date: 1753208055854
+    task-progress:
+      mining:
+        completed: false
+  mining2p1:
+    started: false
+    started-date: 1753207875251
+    completed: true
+    completed-before: true
+    completion-date: 1753207875251
+    task-progress:
+      mining:
+        completed: false
+  mining3p2:
+    started: false
+    started-date: 1753212588650
+    completed: true
+    completed-before: true
+    completion-date: 1753212588650
+    task-progress:
+      mining:
+        completed: false
+  mining6p1:
+    started: false
+    started-date: 1753208965512
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      mining:
+        completed: false
+  mining14p1:
+    started: false
+    started-date: 1753530060363
+    completed: true
+    completed-before: true
+    completion-date: 1753530060363
+    task-progress:
+      mining:
+        completed: false
+  mining1p4:
+    started: false
+    started-date: 1753526713212
+    completed: true
+    completed-before: true
+    completion-date: 1753526713212
+    task-progress:
+      mining:
+        completed: false
+  explorer8p1:
+    started: false
+    started-date: 1753614697588
+    completed: true
+    completed-before: true
+    completion-date: 1753614697588
+    task-progress:
+      walking:
+        completed: false
+  explorer8p2:
+    started: false
+    started-date: 1753615899837
+    completed: true
+    completed-before: true
+    completion-date: 1753615899837
+    task-progress:
+      walking:
+        completed: false
+  explorer8p3:
+    started: false
+    started-date: 1753617063287
+    completed: true
+    completed-before: true
+    completion-date: 1753617063287
+    task-progress:
+      walking:
+        completed: false
+  explorer1p1:
+    started: false
+    started-date: 1754139353848
+    completed: true
+    completed-before: true
+    completion-date: 1754139353848
+    task-progress:
+      walking:
+        completed: false
+  explorer2p1:
+    started: false
+    started-date: 1754139479648
+    completed: true
+    completed-before: true
+    completion-date: 1754139479648
+    task-progress:
+      walking:
+        completed: false
+  explorer2p2:
+    started: false
+    started-date: 1754139908198
+    completed: true
+    completed-before: true
+    completion-date: 1754139908198
+    task-progress:
+      walking:
+        completed: false
+  explorer5p1:
+    started: false
+    started-date: 1754246427645
+    completed: true
+    completed-before: true
+    completion-date: 1754246427645
+    task-progress:
+      walking:
+        completed: false
+  explorer2p3:
+    started: false
+    started-date: 1754666005296
+    completed: true
+    completed-before: true
+    completion-date: 1754666005296
+    task-progress:
+      walking:
+        completed: false
+  explorer2p4:
+    started: false
+    started-date: 1754681619596
+    completed: true
+    completed-before: true
+    completion-date: 1754681619596
+    task-progress:
+      walking:
+        completed: false

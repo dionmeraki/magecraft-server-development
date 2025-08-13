@@ -1,0 +1,11 @@
+quest-progress:
+  cutting1p1:
+    started: true
+    started-date: 1753640075126
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      blockbreak:
+        completed: false
+        progress: 13

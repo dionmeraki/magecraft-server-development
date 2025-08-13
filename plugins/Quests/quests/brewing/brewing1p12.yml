@@ -1,0 +1,35 @@
+tasks:
+  brewing:
+    type: "brewing"
+    amount: 2048
+display:
+  name: "&#03c6fcBrewing &8⇢ &7(Any) #9"
+  lore-normal:
+    - ""
+    - "&#03c6fcQuest Info"
+    - " &#34aeeb• &7Action: &#03c6fcBrew"
+    - " &#34aeeb• &7Item: &#03c6fcAny"
+    - " &#34aeeb• &7Amount: &#03c6fc1024"
+    - " &#34aeeb• &7Progress: &#03c6fc{brewing:progress}&8/&#03c6fc2048"
+    - " &#34aeeb• &7Reward: &#03c6fc250 MageEXP"
+  lore-started:
+    - ""
+    - "&#03c6fcQuest Started"
+  type: "BREWING_STAND"
+
+rewards:
+  - "alonsolevel addexp {player} 250 true true"
+
+placeholders:
+  description: "&7Brew &#34aeeb2048"
+  progress: " &#34aeeb| &#34aeeb{brewing:progress}&8/&#34aeeb2048"
+
+options:
+  category: "brewing"
+  repeatable: false
+  requires:
+    - "brewing1p8"
+  cooldown:
+    enabled: false
+    time: 1440
+  sort-order: 12

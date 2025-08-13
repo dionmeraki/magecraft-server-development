@@ -1,0 +1,39 @@
+quest-progress:
+  hunter4p1:
+    started: false
+    started-date: 1754231292746
+    completed: true
+    completed-before: true
+    completion-date: 1754231292746
+    task-progress:
+      hunter:
+        completed: false
+  hunter4p2:
+    started: true
+    started-date: 1754231313928
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      hunter:
+        completed: false
+        progress: 4
+  explorer1p1:
+    started: false
+    started-date: 1754419277755
+    completed: true
+    completed-before: true
+    completion-date: 1754419277755
+    task-progress:
+      walking:
+        completed: false
+  explorer3p1:
+    started: true
+    started-date: 1754419336882
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      walking:
+        completed: false
+        progress: 346

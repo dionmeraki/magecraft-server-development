@@ -1,0 +1,67 @@
+quest-progress:
+  cutting2p1:
+    started: false
+    started-date: 1753435961775
+    completed: true
+    completed-before: true
+    completion-date: 1753435961775
+    task-progress:
+      blockbreak:
+        completed: false
+  cutting1p1:
+    started: false
+    started-date: 1753436060225
+    completed: true
+    completed-before: true
+    completion-date: 1753436060225
+    task-progress:
+      blockbreak:
+        completed: false
+  cutting12p1:
+    started: false
+    started-date: 1753435782825
+    completed: true
+    completed-before: true
+    completion-date: 1753435782825
+    task-progress:
+      blockbreak:
+        completed: false
+  cutting5p1:
+    started: false
+    started-date: 1753436994741
+    completed: true
+    completed-before: true
+    completion-date: 1753436994741
+    task-progress:
+      blockbreak:
+        completed: false
+  building2p1:
+    started: true
+    started-date: 1753454914164
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      blockplace:
+        completed: false
+        progress: 5
+  building1p1:
+    started: true
+    started-date: 1753454911206
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      blockplace:
+        completed: false
+        progress: 30
+  building6p1:
+    started: true
+    started-date: 1753454918063
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      blockplace:
+        completed: false
+        progress: 18

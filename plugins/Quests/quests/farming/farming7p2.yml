@@ -1,0 +1,37 @@
+tasks:
+  farming:
+    type: "blockbreak"
+    block: MELON
+    amount: 32
+    reverse-if-placed: true
+display:
+  name: "&#03c6fcFarming &8⇢ &7(Melon) #2"
+  lore-normal:
+    - ""
+    - "&#03c6fcQuest Info"
+    - " &#34aeeb• &7Action: &#03c6fcFarming"
+    - " &#34aeeb• &7Item: &#03c6fcMelon"
+    - " &#34aeeb• &7Amount: &#03c6fc32"
+    - " &#34aeeb• &7Progress: &#03c6fc{farming:progress}&8/&#03c6fc32"
+    - " &#34aeeb• &7Reward: &#03c6fc250 MageEXP"
+  lore-started:
+    - ""
+    - "&#03c6fcQuest Started"
+  type: "MELON"
+
+rewards:
+  - "alonsolevel addexp {player} 250 true true"
+
+placeholders:
+  description: "&7Farming &#34aeeb32"
+  progress: " &#34aeeb| &#34aeeb{farming:progress}&8/&#34aeeb32"
+
+options:
+  category: "farming"
+  repeatable: false
+  requires:
+    - "farming7p1"
+  cooldown:
+    enabled: false
+    time: 1440
+  sort-order: 38

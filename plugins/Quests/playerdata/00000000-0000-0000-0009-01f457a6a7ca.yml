@@ -1,0 +1,11 @@
+quest-progress:
+  hunter5p1:
+    started: true
+    started-date: 1754698827241
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      hunter:
+        completed: false
+        progress: 5

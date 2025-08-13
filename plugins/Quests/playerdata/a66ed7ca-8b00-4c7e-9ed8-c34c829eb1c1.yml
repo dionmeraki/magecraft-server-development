@@ -1,0 +1,19 @@
+quest-progress:
+  mining1p1:
+    started: false
+    started-date: 1753139174222
+    completed: true
+    completed-before: true
+    completion-date: 1753139174223
+    task-progress:
+      mining:
+        completed: false
+  mining1p2:
+    started: false
+    started-date: 1753139327540
+    completed: true
+    completed-before: true
+    completion-date: 1753139327540
+    task-progress:
+      mining:
+        completed: false

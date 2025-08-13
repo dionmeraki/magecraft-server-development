@@ -1,0 +1,46 @@
+quest-progress:
+  building19p1:
+    started: false
+    started-date: 1754432211955
+    completed: true
+    completed-before: true
+    completion-date: 1754432211955
+    task-progress:
+      blockplace:
+        completed: false
+  fishing4p1:
+    started: false
+    started-date: 1754507137008
+    completed: true
+    completed-before: true
+    completion-date: 1754507137008
+    task-progress:
+      fishing:
+        completed: false
+  hunter17p1:
+    started: false
+    started-date: 1754516354758
+    completed: true
+    completed-before: true
+    completion-date: 1754516354758
+    task-progress:
+      hunter:
+        completed: false
+  hunter17p3:
+    started: false
+    started-date: 1754516923358
+    completed: true
+    completed-before: true
+    completion-date: 1754516923358
+    task-progress:
+      hunter:
+        completed: false
+  hunter17p2:
+    started: false
+    started-date: 1754516507358
+    completed: true
+    completed-before: true
+    completion-date: 1754516507358
+    task-progress:
+      hunter:
+        completed: false

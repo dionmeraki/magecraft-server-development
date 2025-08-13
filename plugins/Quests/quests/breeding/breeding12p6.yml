@@ -1,0 +1,33 @@
+tasks:
+  breeding:
+    type: breeding
+    mob: CAMEL
+    amount: 256
+display:
+  name: "&#03c6fcBreeding &8\u21E2 &7(Camel) #6"
+  lore-normal:
+  - ''
+  - '&#03c6fcQuest Info'
+  - " &#34aeeb\u2022 &7Action: &#03c6fcBreed"
+  - " &#34aeeb\u2022 &7Mob: &#03c6fcCamel"
+  - " &#34aeeb\u2022 &7Amount: &#03c6fc256"
+  - " &#34aeeb\u2022 &7Progress: &#03c6fc{breeding:progress}&8/&#03c6fc256"
+  - " &#34aeeb\u2022 &7Reward: &#03c6fc750 MageEXP"
+  lore-started:
+  - ''
+  - '&#03c6fcQuest Started'
+  type: CAMEL_SPAWN_EGG
+rewards:
+- alonsolevel addexp {player} 750 true true
+placeholders:
+  description: '&7Breed &#34aeeb256'
+  progress: ' &#34aeeb| &#34aeeb{breeding:progress}&8/&#34aeeb256'
+options:
+  category: breeding
+  repeatable: false
+  cooldown:
+    enabled: false
+    time: 1440
+  sort-order: 6
+  requires:
+    - "breeding12p5"

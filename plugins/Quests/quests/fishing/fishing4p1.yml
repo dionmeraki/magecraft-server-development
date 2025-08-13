@@ -1,0 +1,34 @@
+tasks:
+  fishing:
+    type: "fishing"
+    item: COD
+    amount: 8
+display:
+  name: "&#03c6fcFishing &8⇢ &7(Cod) #1"
+  lore-normal:
+    - ""
+    - "&#03c6fcQuest Info"
+    - " &#34aeeb• &7Action: &#03c6fcCatch"
+    - " &#34aeeb• &7Item: &#03c6fcCod"
+    - " &#34aeeb• &7Amount: &#03c6fc8"
+    - " &#34aeeb• &7Progress: &#03c6fc{fishing:progress}&8/&#03c6fc8"
+    - " &#34aeeb• &7Reward: &#03c6fc250 MageEXP"
+  lore-started:
+    - ""
+    - "&#03c6fcQuest Started"
+  type: "COD"
+
+rewards:
+  - "alonsolevel addexp {player} 250 true true"
+
+placeholders:
+  description: "&7Catch &#34aeeb8"
+  progress: " &#34aeeb| &#34aeeb{fishing:progress}&8/&#34aeeb8"
+
+options:
+  category: "fishing"
+  repeatable: false
+  cooldown:
+    enabled: false
+    time: 1440
+  sort-order: 19

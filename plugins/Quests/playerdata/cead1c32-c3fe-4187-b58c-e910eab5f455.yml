@@ -1,0 +1,48 @@
+quest-progress:
+  explorer1p2:
+    started: false
+    started-date: 1753391153678
+    completed: true
+    completed-before: true
+    completion-date: 1753391153678
+    task-progress:
+      walking:
+        completed: false
+  explorer1p1:
+    started: false
+    started-date: 1753389362228
+    completed: true
+    completed-before: true
+    completion-date: 1753389362228
+    task-progress:
+      walking:
+        completed: false
+  explorer2p1:
+    started: false
+    started-date: 1753389717628
+    completed: true
+    completed-before: true
+    completion-date: 1753389717628
+    task-progress:
+      walking:
+        completed: false
+  explorer5p1:
+    started: true
+    started-date: 1753389338172
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      walking:
+        completed: false
+        progress: 50
+  explorer1p3:
+    started: true
+    started-date: 1753392237418
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      walking:
+        completed: false
+        progress: 420

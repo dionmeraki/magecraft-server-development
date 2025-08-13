@@ -1,0 +1,64 @@
+quest-progress:
+  explorer1p1:
+    started: false
+    started-date: 1753658690337
+    completed: true
+    completed-before: true
+    completion-date: 1753658690337
+    task-progress:
+      walking:
+        completed: false
+  explorer2p2:
+    started: false
+    started-date: 1753659935037
+    completed: true
+    completed-before: true
+    completion-date: 1753659935037
+    task-progress:
+      walking:
+        completed: false
+  explorer2p1:
+    started: false
+    started-date: 1753658861387
+    completed: true
+    completed-before: true
+    completion-date: 1753658861387
+    task-progress:
+      walking:
+        completed: false
+  cutting1p1:
+    started: false
+    started-date: 1753661036437
+    completed: true
+    completed-before: true
+    completion-date: 1753661036437
+    task-progress:
+      blockbreak:
+        completed: false
+  cutting1p2:
+    started: false
+    started-date: 1753661448987
+    completed: true
+    completed-before: true
+    completion-date: 1753661448987
+    task-progress:
+      blockbreak:
+        completed: false
+  cutting12p1:
+    started: false
+    started-date: 1753661228237
+    completed: true
+    completed-before: true
+    completion-date: 1753661228237
+    task-progress:
+      blockbreak:
+        completed: false
+  cutting4p1:
+    started: false
+    started-date: 1754184184048
+    completed: true
+    completed-before: true
+    completion-date: 1754184184048
+    task-progress:
+      blockbreak:
+        completed: false

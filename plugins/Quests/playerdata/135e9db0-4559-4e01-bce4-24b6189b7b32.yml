@@ -1,0 +1,91 @@
+quest-progress:
+  mining2p2:
+    started: false
+    started-date: 1753351457573
+    completed: true
+    completed-before: true
+    completion-date: 1753351457573
+    task-progress:
+      mining:
+        completed: false
+  mining2p1:
+    started: false
+    started-date: 1753351352092
+    completed: true
+    completed-before: true
+    completion-date: 1753351352092
+    task-progress:
+      mining:
+        completed: false
+  cutting4p1:
+    started: false
+    started-date: 1753362294091
+    completed: true
+    completed-before: true
+    completion-date: 1753362294091
+    task-progress:
+      blockbreak:
+        completed: false
+  building19p1:
+    started: false
+    started-date: 1753619456338
+    completed: true
+    completed-before: true
+    completion-date: 1753619456338
+    task-progress:
+      blockplace:
+        completed: false
+  cutting1p1:
+    started: false
+    started-date: 1753457047067
+    completed: true
+    completed-before: true
+    completion-date: 1753457047067
+    task-progress:
+      blockbreak:
+        completed: false
+  mining15p1:
+    started: false
+    started-date: 1753619958487
+    completed: true
+    completed-before: true
+    completion-date: 1753619958487
+    task-progress:
+      mining:
+        completed: false
+  mining17p1:
+    started: false
+    started-date: 1753620313537
+    completed: true
+    completed-before: true
+    completion-date: 1753620313537
+    task-progress:
+      mining:
+        completed: false
+  cutting1p2:
+    started: false
+    started-date: 1753627243587
+    completed: true
+    completed-before: true
+    completion-date: 1753627243587
+    task-progress:
+      blockbreak:
+        completed: false
+  building26p1:
+    started: false
+    started-date: 1753656235837
+    completed: true
+    completed-before: true
+    completion-date: 1753656235837
+    task-progress:
+      blockplace:
+        completed: false
+  building26p2:
+    started: false
+    started-date: 1753659276637
+    completed: true
+    completed-before: true
+    completion-date: 1753659276637
+    task-progress:
+      blockplace:
+        completed: false

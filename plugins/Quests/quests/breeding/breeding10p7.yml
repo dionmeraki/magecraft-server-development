@@ -1,0 +1,34 @@
+tasks:
+  breeding:
+    type: breeding
+    mob: LLAMA
+    amount: 512
+display:
+  name: "&#03c6fcBreeding &8\u21E2 &7(Llama) #7"
+  lore-normal:
+  - ''
+  - '&#03c6fcQuest Info'
+  - " &#34aeeb\u2022 &7Action: &#03c6fcBreed"
+  - " &#34aeeb\u2022 &7Mob: &#03c6fcLlama"
+  - " &#34aeeb\u2022 &7Amount: &#03c6fc512"
+  - " &#34aeeb\u2022 &7Progress: &#03c6fc{breeding:progress}&8/&#03c6fc512"
+  - " &#34aeeb\u2022 &7Reward: &#03c6fc1000 MageEXP &7+ &#03c6fc1 Rare Key"
+  lore-started:
+  - ''
+  - '&#03c6fcQuest Started'
+  type: LLAMA_SPAWN_EGG
+rewards:
+- alonsolevel addexp {player} 1000 true true
+- cc give {player} Rare 1
+placeholders:
+  description: '&7Breed &#34aeeb512'
+  progress: ' &#34aeeb| &#34aeeb{breeding:progress}&8/&#34aeeb512'
+options:
+  category: breeding
+  repeatable: false
+  cooldown:
+    enabled: false
+    time: 1440
+  sort-order: 7
+  requires:
+    - "breeding10p6"

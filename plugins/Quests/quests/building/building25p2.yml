@@ -1,0 +1,37 @@
+tasks:
+  blockplace:
+    type: "blockplace"
+    block: SAND
+    amount: 256
+    reverse-if-broken: true
+display:
+  name: "&#03c6fcBuilding &8⇢ &7(Sand) #2"
+  lore-normal:
+    - ""
+    - "&#03c6fcQuest Info"
+    - " &#34aeeb• &7Action: &#03c6fcPlace"
+    - " &#34aeeb• &7Block: &#03c6fcSand"
+    - " &#34aeeb• &7Amount: &#03c6fc256"
+    - " &#34aeeb• &7Progress: &#03c6fc{blockplace:progress}&8/&#03c6fc256"
+    - " &#34aeeb• &7Reward: &#03c6fc250 MageEXP"
+  lore-started:
+    - ""
+    - "&#03c6fcQuest Started"
+  type: "SAND"
+
+rewards:
+  - "alonsolevel addexp {player} 250 true true"
+
+placeholders:
+  description: "&7Place &#34aeeb256 &7blocks."
+  progress: " &#34aeeb| &#34aeeb{blockplace:progress}&8/&#34aeeb256 &7Placed"
+
+options:
+  category: "building"
+  repeatable: false
+  requires:
+    - "building25p1"
+  cooldown:
+    enabled: false
+    time: 1440
+  sort-order: 98

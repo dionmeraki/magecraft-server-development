@@ -1,0 +1,84 @@
+quest-progress:
+  explorer1p1:
+    started: false
+    started-date: 1754418324205
+    completed: true
+    completed-before: true
+    completion-date: 1754418324205
+    task-progress:
+      walking:
+        completed: false
+  explorer2p1:
+    started: false
+    started-date: 1754418425405
+    completed: true
+    completed-before: true
+    completion-date: 1754418425405
+    task-progress:
+      walking:
+        completed: false
+  hunter17p1:
+    started: false
+    started-date: 1754501477158
+    completed: true
+    completed-before: true
+    completion-date: 1754501477158
+    task-progress:
+      hunter:
+        completed: false
+  explorer2p2:
+    started: false
+    started-date: 1754500330708
+    completed: true
+    completed-before: true
+    completion-date: 1754500330708
+    task-progress:
+      walking:
+        completed: false
+  explorer2p3:
+    started: false
+    started-date: 1754502657658
+    completed: true
+    completed-before: true
+    completion-date: 1754502657658
+    task-progress:
+      walking:
+        completed: false
+  explorer1p2:
+    started: false
+    started-date: 1754503367308
+    completed: true
+    completed-before: true
+    completion-date: 1754503367308
+    task-progress:
+      walking:
+        completed: false
+  hunter17p2:
+    started: true
+    started-date: 1754501495583
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      hunter:
+        completed: false
+        progress: 12
+  explorer2p4:
+    started: true
+    started-date: 1754502675040
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      walking:
+        completed: false
+        progress: 7215
+  mining1p1:
+    started: true
+    started-date: 1754590398545
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      mining:
+        completed: false

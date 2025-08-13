@@ -1,0 +1,37 @@
+tasks:
+  blockbreak:
+    type: "blockbreak"
+    block: JUNGLE_LOG
+    amount: 2048
+    reverse-if-placed: true
+display:
+  name: "&#03c6fcCutting &8⇢ &7(Jungle Log) #3"
+  lore-normal:
+    - ""
+    - "&#03c6fcQuest Info"
+    - " &#34aeeb• &7Action: &#03c6fcBreak"
+    - " &#34aeeb• &7Block: &#03c6fcJungle Log"
+    - " &#34aeeb• &7Amount: &#03c6fc2048"
+    - " &#34aeeb• &7Progress: &#03c6fc{blockbreak:progress}&8/&#03c6fc2048"
+    - " &#34aeeb• &7Reward: &#03c6fc250 MageEXP"
+  lore-started:
+    - ""
+    - "&#03c6fcQuest Started"
+  type: "JUNGLE_LOG"
+
+rewards:
+  - "alonsolevel addexp {player} 250 true true"
+
+placeholders:
+  description: "&7Break &#34aeeb2048 &7blocks."
+  progress: " &#34aeeb| &#34aeeb{blockbreak:progress}&8/&#34aeeb2048 &7Broken"
+
+options:
+  category: "woodcutting"
+  repeatable: false
+  requires:
+    - "cutting3p2"
+  cooldown:
+    enabled: false
+    time: 1440
+  sort-order: 51

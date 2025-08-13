@@ -1,0 +1,36 @@
+tasks:
+  fishing:
+    type: "fishing"
+    item: PUFFERFISH
+    amount: 128
+display:
+  name: "&#03c6fcFishing &8⇢ &7(Pufferfish) #5"
+  lore-normal:
+    - ""
+    - "&#03c6fcQuest Info"
+    - " &#34aeeb• &7Action: &#03c6fcCatch"
+    - " &#34aeeb• &7Item: &#03c6fcPufferfish"
+    - " &#34aeeb• &7Amount: &#03c6fc128"
+    - " &#34aeeb• &7Progress: &#03c6fc{fishing:progress}&8/&#03c6fc128"
+    - " &#34aeeb• &7Reward: &#03c6fc250 MageEXP"
+  lore-started:
+    - ""
+    - "&#03c6fcQuest Started"
+  type: "PUFFERFISH"
+
+rewards:
+  - "alonsolevel addexp {player} 250 true true"
+
+placeholders:
+  description: "&7Catch &#34aeeb128"
+  progress: " &#34aeeb| &#34aeeb{fishing:progress}&8/&#34aeeb128"
+
+options:
+  category: "fishing"
+  repeatable: false
+  requires:
+    - "fishing1p4"
+  cooldown:
+    enabled: false
+    time: 1440
+  sort-order: 5

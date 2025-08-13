@@ -1,0 +1,73 @@
+quest-progress:
+  fishing3p1:
+    started: false
+    started-date: 1753606361837
+    completed: true
+    completed-before: true
+    completion-date: 1753606361837
+    task-progress:
+      fishing:
+        completed: false
+  fishing4p1:
+    started: false
+    started-date: 1753562180612
+    completed: true
+    completed-before: true
+    completion-date: 1753562180612
+    task-progress:
+      fishing:
+        completed: false
+  fishing4p2:
+    started: false
+    started-date: 1753562728463
+    completed: true
+    completed-before: true
+    completion-date: 1753562728463
+    task-progress:
+      fishing:
+        completed: false
+  fishing4p3:
+    started: false
+    started-date: 1753608034987
+    completed: true
+    completed-before: true
+    completion-date: 1753608034987
+    task-progress:
+      fishing:
+        completed: false
+  fishing3p2:
+    started: false
+    started-date: 1753636834237
+    completed: true
+    completed-before: true
+    completion-date: 1753636834237
+    task-progress:
+      fishing:
+        completed: false
+  explorer8p1:
+    started: false
+    started-date: 1753614646987
+    completed: true
+    completed-before: true
+    completion-date: 1753614646987
+    task-progress:
+      walking:
+        completed: false
+  fishing3p3:
+    started: false
+    started-date: 1753810719316
+    completed: true
+    completed-before: true
+    completion-date: 1753810719316
+    task-progress:
+      fishing:
+        completed: false
+  fishing4p4:
+    started: false
+    started-date: 1753713834561
+    completed: true
+    completed-before: true
+    completion-date: 1753713834561
+    task-progress:
+      fishing:
+        completed: false

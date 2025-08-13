@@ -1,0 +1,33 @@
+tasks:
+  breeding:
+    type: breeding
+    mob: SHEEP
+    amount: 16
+display:
+  name: "&#03c6fcBreeding &8\u21E2 &7(Sheep) #2"
+  lore-normal:
+  - ''
+  - '&#03c6fcQuest Info'
+  - " &#34aeeb\u2022 &7Action: &#03c6fcBreed"
+  - " &#34aeeb\u2022 &7Mob: &#03c6fcSheep"
+  - " &#34aeeb\u2022 &7Amount: &#03c6fc16"
+  - " &#34aeeb\u2022 &7Progress: &#03c6fc{breeding:progress}&8/&#03c6fc16"
+  - " &#34aeeb\u2022 &7Reward: &#03c6fc250 MageEXP"
+  lore-started:
+  - ''
+  - '&#03c6fcQuest Started'
+  type: SHEEP_SPAWN_EGG
+rewards:
+- alonsolevel addexp {player} 250 true true
+placeholders:
+  description: '&7Breed &#34aeeb16'
+  progress: ' &#34aeeb| &#34aeeb{breeding:progress}&8/&#34aeeb16'
+options:
+  category: breeding
+  repeatable: false
+  cooldown:
+    enabled: false
+    time: 1440
+  sort-order: 2
+  requires:
+    - "breeding3p1"

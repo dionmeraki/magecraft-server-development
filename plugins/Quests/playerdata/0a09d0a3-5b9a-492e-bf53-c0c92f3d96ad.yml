@@ -1,0 +1,92 @@
+quest-progress:
+  hunter15p1:
+    started: false
+    started-date: 1754418300141
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      hunter:
+        completed: false
+  hunter12p2:
+    started: false
+    started-date: 1754500470658
+    completed: true
+    completed-before: true
+    completion-date: 1754500470658
+    task-progress:
+      hunter:
+        completed: false
+  hunter12p1:
+    started: false
+    started-date: 1754417948955
+    completed: true
+    completed-before: true
+    completion-date: 1754417948955
+    task-progress:
+      hunter:
+        completed: false
+  hunter3p3:
+    started: false
+    started-date: 1754418347805
+    completed: true
+    completed-before: true
+    completion-date: 1754418347805
+    task-progress:
+      hunter:
+        completed: false
+  hunter3p4:
+    started: false
+    started-date: 1754501044658
+    completed: true
+    completed-before: true
+    completion-date: 1754501044658
+    task-progress:
+      hunter:
+        completed: false
+  hunter3p1:
+    started: false
+    started-date: 1754417919705
+    completed: true
+    completed-before: true
+    completion-date: 1754417919705
+    task-progress:
+      hunter:
+        completed: false
+  hunter3p2:
+    started: false
+    started-date: 1754418002355
+    completed: true
+    completed-before: true
+    completion-date: 1754418002355
+    task-progress:
+      hunter:
+        completed: false
+  hunter12p3:
+    started: false
+    started-date: 1754591062280
+    completed: true
+    completed-before: true
+    completion-date: 1754591062280
+    task-progress:
+      hunter:
+        completed: false
+  hunter3p5:
+    started: true
+    started-date: 1754501054105
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      hunter:
+        completed: false
+        progress: 81
+  breeding1p1:
+    started: false
+    started-date: 1755007618880
+    completed: true
+    completed-before: true
+    completion-date: 1755007618880
+    task-progress:
+      breeding:
+        completed: false

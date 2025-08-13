@@ -1,0 +1,37 @@
+tasks:
+  farming:
+    type: "blockbreak"
+    block: BAMBOO
+    amount: 256
+    reverse-if-placed: true
+display:
+  name: "&#03c6fcFarming &8⇢ &7(Bamboo) #5"
+  lore-normal:
+    - ""
+    - "&#03c6fcQuest Info"
+    - " &#34aeeb• &7Action: &#03c6fcFarming"
+    - " &#34aeeb• &7Item: &#03c6fcBamboo"
+    - " &#34aeeb• &7Amount: &#03c6fc256"
+    - " &#34aeeb• &7Progress: &#03c6fc{farming:progress}&8/&#03c6fc256"
+    - " &#34aeeb• &7Reward: &#03c6fc250 MageEXP"
+  lore-started:
+    - ""
+    - "&#03c6fcQuest Started"
+  type: "BAMBOO"
+
+rewards:
+  - "alonsolevel addexp {player} 250 true true"
+
+placeholders:
+  description: "&7Farming &#34aeeb256"
+  progress: " &#34aeeb| &#34aeeb{farming:progress}&8/&#34aeeb256"
+
+options:
+  category: "farming"
+  repeatable: false
+  requires:
+    - "farming9p4"
+  cooldown:
+    enabled: false
+    time: 1440
+  sort-order: 53

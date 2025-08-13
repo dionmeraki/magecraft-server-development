@@ -1,0 +1,29 @@
+quest-progress:
+  cutting1p1:
+    started: false
+    started-date: 1753363269813
+    completed: true
+    completed-before: true
+    completion-date: 1753363269813
+    task-progress:
+      blockbreak:
+        completed: false
+  hunter3p1:
+    started: false
+    started-date: 1753273791276
+    completed: true
+    completed-before: true
+    completion-date: 1753273791276
+    task-progress:
+      hunter:
+        completed: false
+  cutting1p2:
+    started: true
+    started-date: 1753363327838
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      blockbreak:
+        completed: false
+        progress: 174

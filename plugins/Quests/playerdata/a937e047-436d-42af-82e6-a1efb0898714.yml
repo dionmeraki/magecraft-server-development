@@ -1,0 +1,46 @@
+quest-progress:
+  farming9p2:
+    started: false
+    started-date: 1754066276094
+    completed: true
+    completed-before: true
+    completion-date: 1754066276094
+    task-progress:
+      farming:
+        completed: false
+  farming9p1:
+    started: false
+    started-date: 1754066255744
+    completed: true
+    completed-before: true
+    completion-date: 1754066255744
+    task-progress:
+      farming:
+        completed: false
+  farming9p4:
+    started: false
+    started-date: 1754066414743
+    completed: true
+    completed-before: true
+    completion-date: 1754066414743
+    task-progress:
+      farming:
+        completed: false
+  farming9p3:
+    started: false
+    started-date: 1754066372795
+    completed: true
+    completed-before: true
+    completion-date: 1754066372795
+    task-progress:
+      farming:
+        completed: false
+  explorer2p1:
+    started: false
+    started-date: 1754066840643
+    completed: true
+    completed-before: true
+    completion-date: 1754066840643
+    task-progress:
+      walking:
+        completed: false

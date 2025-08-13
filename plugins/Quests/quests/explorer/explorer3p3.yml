@@ -1,0 +1,36 @@
+tasks:
+  walking:
+    type: "walking"
+    distance: 4000
+    mode: swimming
+display:
+  name: "&#03c6fcExplorer &8⇢ &7(Swimming) #3"
+  lore-normal:
+    - ""
+    - "&#03c6fcQuest Info"
+    - " &#34aeeb• &7Action: &#03c6fcExplorer"
+    - " &#34aeeb• &7Action: &#03c6fcSwimming"
+    - " &#34aeeb• &7Amount: &#03c6fc4000"
+    - " &#34aeeb• &7Progress: &#03c6fc{walking:progress}&8/&#03c6fc4000"
+    - " &#34aeeb• &7Reward: &#03c6fc250 MageEXP"
+  lore-started:
+    - ""
+    - "&#03c6fcQuest Started"
+  type: "WATER_BUCKET"
+
+rewards:
+  - "alonsolevel addexp {player} 250 true true"
+
+placeholders:
+  description: "&7Explorer &#34aeeb4000"
+  progress: " &#34aeeb| &#34aeeb{walking:progress}&8/&#34aeeb4000"
+
+options:
+  category: "explorer"
+  repeatable: false
+  requires:
+    - "explorer3p2"
+  cooldown:
+    enabled: false
+    time: 1440
+  sort-order: 15

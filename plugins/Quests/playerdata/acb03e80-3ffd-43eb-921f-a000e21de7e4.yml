@@ -1,0 +1,130 @@
+quest-progress:
+  cutting1p1:
+    started: false
+    started-date: 1753437309750
+    completed: true
+    completed-before: true
+    completion-date: 1753437309750
+    task-progress:
+      blockbreak:
+        completed: false
+  fishing3p1:
+    started: true
+    started-date: 1753529134161
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      fishing:
+        completed: false
+        progress: 3
+  explorer8p2:
+    started: false
+    started-date: 1753540611663
+    completed: true
+    completed-before: true
+    completion-date: 1753540611663
+    task-progress:
+      walking:
+        completed: false
+  explorer8p1:
+    started: false
+    started-date: 1753540183412
+    completed: true
+    completed-before: true
+    completion-date: 1753540183412
+    task-progress:
+      walking:
+        completed: false
+  explorer8p3:
+    started: false
+    started-date: 1753610717637
+    completed: true
+    completed-before: true
+    completion-date: 1753610717637
+    task-progress:
+      walking:
+        completed: false
+  explorer3p1:
+    started: false
+    started-date: 1753615320087
+    completed: true
+    completed-before: true
+    completion-date: 1753615320087
+    task-progress:
+      walking:
+        completed: false
+  explorer7p2:
+    started: false
+    started-date: 1753644122737
+    completed: true
+    completed-before: true
+    completion-date: 1753644122737
+    task-progress:
+      walking:
+        completed: false
+  explorer7p1:
+    started: false
+    started-date: 1753643875387
+    completed: true
+    completed-before: true
+    completion-date: 1753643875387
+    task-progress:
+      walking:
+        completed: false
+  explorer7p3:
+    started: false
+    started-date: 1753644981687
+    completed: true
+    completed-before: true
+    completion-date: 1753644981687
+    task-progress:
+      walking:
+        completed: false
+  explorer4p2:
+    started: false
+    started-date: 1753700735301
+    completed: true
+    completed-before: true
+    completion-date: 1753700735301
+    task-progress:
+      walking:
+        completed: false
+  explorer4p1:
+    started: false
+    started-date: 1753700462051
+    completed: true
+    completed-before: true
+    completion-date: 1753700462051
+    task-progress:
+      walking:
+        completed: false
+  explorer4p3:
+    started: true
+    started-date: 1753701361985
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      walking:
+        completed: false
+        progress: 2329
+  cutting3p1:
+    started: false
+    started-date: 1753722051701
+    completed: true
+    completed-before: true
+    completion-date: 1753722051701
+    task-progress:
+      blockbreak:
+        completed: false
+  cutting3p2:
+    started: true
+    started-date: 1753722176988
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      blockbreak:
+        completed: false
+        progress: 189

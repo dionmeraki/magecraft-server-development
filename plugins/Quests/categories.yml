@@ -1,0 +1,200 @@
+# Categories are a way of grouping up quests.
+# When a player uses /quests, a menu of categories will be presented to them.
+# When a player clicks ona category, a list of quests under that category will show.
+# If categories are disabled, all quests will be shown under one big GUI.
+# Players can access specific categories by command using /quests c [category].
+# If a quest does not have a category, it will not be shown.
+categories:
+  building:
+    display:
+      name: "&#03c6fcBuilding"
+      lore:
+        - ""
+        - "&#03c6fcCategory Info"
+        - " &#34aeeb• &7Quests: &#03c6fc%quests_category:building_all%"
+        - " &#34aeeb• &7Started: &#03c6fc%quests_category:building_started%"
+        - " &#34aeeb• &7Completed: &#03c6fc%quests_category:building_completed%&8/&#03c6fc%quests_category:building_all%"
+        - ""
+        - "&eClick to view building quests."
+      type: "OAK_PLANKS"
+      owner-base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmVlNTU0YWJlMTRmZGE5MmVmNWVjOTIxMjIyZmU2MGMyNjhhOGFiZGY0MTIwZDRmMjgzZTgwM2RlOGQzZmUwYiJ9fX0="
+  mining:
+    display:
+      name: "&#03c6fcMining"
+      lore:
+        - ""
+        - "&#03c6fcCategory Info"
+        - " &#34aeeb• &7Quests: &#03c6fc%quests_category:mining_all%"
+        - " &#34aeeb• &7Started: &#03c6fc%quests_category:mining_started%"
+        - " &#34aeeb• &7Completed: &#03c6fc%quests_category:mining_completed%&8/&#03c6fc%quests_category:mining_all%"
+        - ""
+        - "&eClick to view mining quests."
+      type: "DIAMOND_PICKAXE"
+      owner-base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWU5ODYyMmRiNDMwNDg2MWNjOWJlZjhiOTBkNTk2MjE3NDMxOGJmNGU2YTkwZjJkMmViNDJlYzhiZmFlMjlhNyJ9fX0="
+  farming:
+    display:
+      name: "&#03c6fcFarming"
+      lore:
+        - ""
+        - "&#03c6fcCategory Info"
+        - " &#34aeeb• &7Quests: &#03c6fc%quests_category:farming_all%"
+        - " &#34aeeb• &7Started: &#03c6fc%quests_category:farming_started%"
+        - " &#34aeeb• &7Completed: &#03c6fc%quests_category:farming_completed%&8/&#03c6fc%quests_category:farming_all%"
+        - ""
+        - "&eClick to view farming quests."
+      type: "STONE_HOE"
+      owner-base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjFmODAyNTFiZGNiZTE0YmYzNjFkNGY2M2UwZmYzOTE2ZWZjNzNmZGIzYjI3MTRkNzcyODdiNTU1MmYwNTE0YiJ9fX0="
+  woodcutting:
+    display:
+      name: "&#03c6fcWoodcutting"
+      lore:
+        - ""
+        - "&#03c6fcCategory Info"
+        - " &#34aeeb• &7Quests: &#03c6fc%quests_category:woodcutting_all%"
+        - " &#34aeeb• &7Started: &#03c6fc%quests_category:woodcutting_started%"
+        - " &#34aeeb• &7Completed: &#03c6fc%quests_category:woodcutting_completed%&8/&#03c6fc%quests_category:woodcutting_all%"
+        - ""
+        - "&eClick to view woodcutting quests."
+      type: "GOLDEN_AXE"
+      owner-base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2YxMzQ2MDkyYzgwZDNkYjIxN2VmZTRjOTM2OTY5MWU2MWM4YWZjMWIyODc0MWZhNTA0ODJjOTJjOWZkM2QxOCJ9fX0="
+  hunter:
+    display:
+      name: "&#03c6fcHunting"
+      lore:
+        - ""
+        - "&#03c6fcCategory Info"
+        - " &#34aeeb• &7Quests: &#03c6fc%quests_category:hunter_all%"
+        - " &#34aeeb• &7Started: &#03c6fc%quests_category:hunter_started%"
+        - " &#34aeeb• &7Completed: &#03c6fc%quests_category:hunter_completed%&8/&#03c6fc%quests_category:hunter_all%"
+        - ""
+        - "&eClick to view hunter quests."
+      type: "DIAMOND_SWORD"
+      owner-base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGFiNjJjNTgzNGQyYTJlMGUwNjk5MDhlYWViMWE1MDg0YTFlYWEyYTk5NjM1NDQ1Y2U3MGYzMTRiMGM4ODAyYyJ9fX0="
+  fishing:
+    display:
+      name: "&#03c6fcFishing"
+      lore:
+        - ""
+        - "&#03c6fcCategory Info"
+        - " &#34aeeb• &7Quests: &#03c6fc%quests_category:fishing_all%"
+        - " &#34aeeb• &7Started: &#03c6fc%quests_category:fishing_started%"
+        - " &#34aeeb• &7Completed: &#03c6fc%quests_category:fishing_completed%&8/&#03c6fc%quests_category:fishing_all%"
+        - ""
+        - "&eClick to view fishing quests."
+      type: "FISHING_ROD"
+      owner-base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmRkNGI5NjcyNmNmZDM2MDE1YWYzNzc4MzM2YzUyMjZhZTEyZmU4MGNhOGFmZWVlNzYzZjQ1NDJhODgzYzI4MiJ9fX0="
+  brewing:
+    display:
+      name: "&#03c6fcBrewing"
+      lore:
+        - ""
+        - "&#03c6fcCategory Info"
+        - " &#34aeeb• &7Quests: &#03c6fc%quests_category:brewing_all%"
+        - " &#34aeeb• &7Started: &#03c6fc%quests_category:brewing_started%"
+        - " &#34aeeb• &7Completed: &#03c6fc%quests_category:brewing_completed%&8/&#03c6fc%quests_category:brewing_all%"
+        - ""
+        - "&eClick to view brewing quests."
+      type: "BREWING_STAND"
+      owner-base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWI1NWM2M2I5YmY1NmExOWVlYjc2YTA1MzZkYTViODczY2I3NTI0NTEzMGRiNjRjNGFjMTRjMzEyNGI4MGM1NyJ9fX0="
+  explorer:
+    display:
+      name: "&#03c6fcExploring"
+      lore:
+        - ""
+        - "&#03c6fcCategory Info"
+        - " &#34aeeb• &7Quests: &#03c6fc%quests_category:explorer_all%"
+        - " &#34aeeb• &7Started: &#03c6fc%quests_category:explorer_started%"
+        - " &#34aeeb• &7Completed: &#03c6fc%quests_category:explorer_completed%&8/&#03c6fc%quests_category:explorer_all%"
+        - ""
+        - "&eClick to view explorer quests."
+      type: "COMPASS"
+  breeding:
+    display:
+      name: "&#03c6fcBreeding"
+      lore:
+        - ""
+        - "&#03c6fcCategory Info"
+        - " &#34aeeb• &7Quests: &#03c6fc%quests_category:breeding_all%"
+        - " &#34aeeb• &7Started: &#03c6fc%quests_category:breeding_started%"
+        - " &#34aeeb• &7Completed: &#03c6fc%quests_category:breeding_completed%&8/&#03c6fc%quests_category:breeding_all%"
+        - ""
+        - "&eClick to view breeding quests."
+      type: "WHEAT"
+      
+  taming:
+    display:
+      name: "&#03c6fcTaming"
+      lore:
+        - ""
+        - "&#03c6fcCategory Info"
+        - " &#34aeeb• &7Quests: &#03c6fc%quests_category:taming_all%"
+        - " &#34aeeb• &7Started: &#03c6fc%quests_category:taming_started%"
+        - " &#34aeeb• &7Completed: &#03c6fc%quests_category:taming_completed%&8/&#03c6fc%quests_category:taming_all%"
+        - ""
+        - "&eClick to view taming quests."
+      type: "BONE"
+
+  smelting:
+    display:
+      name: "&#03c6fcSmelting"
+      lore:
+        - ""
+        - "&#03c6fcCategory Info"
+        - " &#34aeeb• &7Quests: &#03c6fc%quests_category:smelting_all%"
+        - " &#34aeeb• &7Started: &#03c6fc%quests_category:smelting_started%"
+        - " &#34aeeb• &7Completed: &#03c6fc%quests_category:smelting_completed%&8/&#03c6fc%quests_category:smelting_all%"
+        - ""
+        - "&eClick to view smelting quests."
+      type: "FURNACE"
+
+  terraforming:
+    display:
+      name: "&#03c6fcTerraforming"
+      lore:
+        - ""
+        - "&#03c6fcCategory Info"
+        - " &#34aeeb• &7Quests: &#03c6fc%quests_category:terraforming_all%"
+        - " &#34aeeb• &7Started: &#03c6fc%quests_category:terraforming_started%"
+        - " &#34aeeb• &7Completed: &#03c6fc%quests_category:terraforming_completed%&8/&#03c6fc%quests_category:terraforming_all%"
+        - ""
+        - "&eClick to view terraforming quests."
+      type: "GRASS_BLOCK"
+
+  decorating:
+    display:
+      name: "&#03c6fcDecorating"
+      lore:
+        - ""
+        - "&#03c6fcCategory Info"
+        - " &#34aeeb• &7Quests: &#03c6fc%quests_category:decorating_all%"
+        - " &#34aeeb• &7Started: &#03c6fc%quests_category:decorating_started%"
+        - " &#34aeeb• &7Completed: &#03c6fc%quests_category:decorating_completed%&8/&#03c6fc%quests_category:decorating_all%"
+        - ""
+        - "&eClick to view decorating quests."
+      type: "PAINTING"
+
+  collecting:
+    display:
+      name: "&#03c6fcCollecting"
+      lore:
+        - ""
+        - "&#03c6fcCategory Info"
+        - " &#34aeeb• &7Quests: &#03c6fc%quests_category:collecting_all%"
+        - " &#34aeeb• &7Started: &#03c6fc%quests_category:collecting_started%"
+        - " &#34aeeb• &7Completed: &#03c6fc%quests_category:collecting_completed%&8/&#03c6fc%quests_category:collecting_all%"
+        - ""
+        - "&eClick to view collecting quests."
+      type: "MUSIC_DISC_WARD"
+
+  redstone:
+    display:
+      name: "&#03c6fcRedstone"
+      lore:
+        - ""
+        - "&#03c6fcCategory Info"
+        - " &#34aeeb• &7Quests: &#03c6fc%quests_category:redstone_all%"
+        - " &#34aeeb• &7Started: &#03c6fc%quests_category:redstone_started%"
+        - " &#34aeeb• &7Completed: &#03c6fc%quests_category:redstone_completed%&8/&#03c6fc%quests_category:redstone_all%"
+        - ""
+        - "&eClick to view redstone quests."
+      type: "REDSTONE"

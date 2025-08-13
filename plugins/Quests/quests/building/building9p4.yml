@@ -1,0 +1,37 @@
+tasks:
+  blockplace:
+    type: "blockplace"
+    block: WARPED_PLANKS
+    amount: 4096
+    reverse-if-broken: true
+display:
+  name: "&#03c6fcBuilding &8⇢ &7(Warped Planks) #4"
+  lore-normal:
+    - ""
+    - "&#03c6fcQuest Info"
+    - " &#34aeeb• &7Action: &#03c6fcPlace"
+    - " &#34aeeb• &7Block: &#03c6fcWarped Planks"
+    - " &#34aeeb• &7Amount: &#03c6fc4096"
+    - " &#34aeeb• &7Progress: &#03c6fc{blockplace:progress}&8/&#03c6fc4096"
+    - " &#34aeeb• &7Reward: &#03c6fc250 MageEXP"
+  lore-started:
+    - ""
+    - "&#03c6fcQuest Started"
+  type: "WARPED_PLANKS"
+
+rewards:
+  - "alonsolevel addexp {player} 250 true true"
+
+placeholders:
+  description: "&7Place&#34aeeb 4096 &7blocks."
+  progress: " &#34aeeb| &#34aeeb{blockplace:progress}&8/&#34aeeb4096 &7Placed"
+
+options:
+  category: "building"
+  repeatable: false
+  requires:
+    - "building9p3"
+  cooldown:
+    enabled: false
+    time: 1440
+  sort-order: 36

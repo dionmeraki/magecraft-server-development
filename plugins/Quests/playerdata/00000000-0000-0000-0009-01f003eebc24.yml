@@ -1,0 +1,19 @@
+quest-progress:
+  farming8p1:
+    started: false
+    started-date: 1753092623663
+    completed: true
+    completed-before: true
+    completion-date: 1753092623663
+    task-progress:
+      farming:
+        completed: false
+  mining1p1:
+    started: false
+    started-date: 1753094089402
+    completed: true
+    completed-before: true
+    completion-date: 1753094089402
+    task-progress:
+      mining:
+        completed: false

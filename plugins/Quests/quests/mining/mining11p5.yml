@@ -1,0 +1,39 @@
+tasks:
+  mining:
+    type: "blockbreak"
+    block: DEEPSLATE_COAL_ORE
+    amount: 256
+    reverse-if-placed: true
+    check-coreprotect: true
+    check-coreprotect-time: 2147483647
+display:
+  name: "&#03c6fcMining &8⇢ &7(Coal Ore) #5"
+  lore-normal:
+    - ""
+    - "&#03c6fcQuest Info"
+    - " &#34aeeb• &7Action: &#03c6fcBreak"
+    - " &#34aeeb• &7Block: &#03c6fcCoal Ore"
+    - " &#34aeeb• &7Amount: &#03c6fc256"
+    - " &#34aeeb• &7Progress: &#03c6fc{mining:progress}&8/&#03c6fc256"
+    - " &#34aeeb• &7Reward: &#03c6fc250 MageEXP"
+  lore-started:
+    - ""
+    - "&#03c6fcQuest Started"
+  type: "DEEPSLATE_COAL_ORE"
+
+rewards:
+  - "alonsolevel addexp {player} 250 true true"
+
+placeholders:
+  description: "&7Break &#34aeeb256"
+  progress: " &#34aeeb| &#34aeeb{mining:progress}&8/&#34aeeb256"
+
+options:
+  category: "mining"
+  repeatable: false
+  requires:
+    - "mining11p4"
+  cooldown:
+    enabled: false
+    time: 1440
+  sort-order: 64

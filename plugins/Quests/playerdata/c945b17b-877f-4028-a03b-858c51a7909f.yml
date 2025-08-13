@@ -1,0 +1,47 @@
+quest-progress:
+  cutting1p1:
+    started: false
+    started-date: 1753228651743
+    completed: true
+    completed-before: true
+    completion-date: 1753228651744
+    task-progress:
+      blockbreak:
+        completed: false
+  cutting1p2:
+    started: true
+    started-date: 1753228661867
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      blockbreak:
+        completed: false
+        progress: 127
+  mining1p1:
+    started: false
+    started-date: 1753231074202
+    completed: true
+    completed-before: true
+    completion-date: 1753231074202
+    task-progress:
+      mining:
+        completed: false
+  mining3p1:
+    started: false
+    started-date: 1753231555478
+    completed: true
+    completed-before: true
+    completion-date: 1753231555478
+    task-progress:
+      mining:
+        completed: false
+  mining1p2:
+    started: false
+    started-date: 1753393533678
+    completed: true
+    completed-before: true
+    completion-date: 1753393533678
+    task-progress:
+      mining:
+        completed: false

@@ -1,0 +1,28 @@
+quest-progress:
+  cutting2p1:
+    started: true
+    started-date: 1753944209727
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      blockbreak:
+        completed: false
+  explorer2p2:
+    started: false
+    started-date: 1753945917151
+    completed: true
+    completed-before: true
+    completion-date: 1753945917151
+    task-progress:
+      walking:
+        completed: false
+  explorer2p1:
+    started: false
+    started-date: 1753945167651
+    completed: true
+    completed-before: true
+    completion-date: 1753945167651
+    task-progress:
+      walking:
+        completed: false

@@ -1,0 +1,93 @@
+quest-progress:
+  explorer1p1:
+    started: false
+    started-date: 1754707660671
+    completed: true
+    completed-before: true
+    completion-date: 1754707660671
+    task-progress:
+      walking:
+        completed: false
+  explorer2p2:
+    started: false
+    started-date: 1754708007471
+    completed: true
+    completed-before: true
+    completion-date: 1754708007471
+    task-progress:
+      walking:
+        completed: false
+  explorer2p1:
+    started: false
+    started-date: 1754707478721
+    completed: true
+    completed-before: true
+    completion-date: 1754707478721
+    task-progress:
+      walking:
+        completed: false
+  explorer5p1:
+    started: false
+    started-date: 1754713338871
+    completed: true
+    completed-before: true
+    completion-date: 1754713338871
+    task-progress:
+      walking:
+        completed: false
+  mining1p1:
+    started: false
+    started-date: 1754707967121
+    completed: true
+    completed-before: true
+    completion-date: 1754707967121
+    task-progress:
+      mining:
+        completed: false
+  mining17p1:
+    started: false
+    started-date: 1754709251322
+    completed: true
+    completed-before: true
+    completion-date: 1754709251322
+    task-progress:
+      mining:
+        completed: false
+  cutting3p2:
+    started: true
+    started-date: 1754717102748
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      blockbreak:
+        completed: false
+        progress: 141
+  cutting3p1:
+    started: false
+    started-date: 1754717098371
+    completed: true
+    completed-before: true
+    completion-date: 1754717098371
+    task-progress:
+      blockbreak:
+        completed: false
+  cutting1p1:
+    started: true
+    started-date: 1754716912194
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      blockbreak:
+        completed: false
+        progress: 39
+  explorer2p3:
+    started: false
+    started-date: 1754719265421
+    completed: true
+    completed-before: true
+    completion-date: 1754719265421
+    task-progress:
+      walking:
+        completed: false

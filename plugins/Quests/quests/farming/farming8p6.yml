@@ -1,0 +1,37 @@
+tasks:
+  farming:
+    type: "blockbreak"
+    block: SUGAR_CANE
+    amount: 512
+    reverse-if-placed: true
+display:
+  name: "&#03c6fcFarming &8⇢ &7(Sugar Cane) #6"
+  lore-normal:
+    - ""
+    - "&#03c6fcQuest Info"
+    - " &#34aeeb• &7Action: &#03c6fcFarming"
+    - " &#34aeeb• &7Item: &#03c6fcSugar Cane"
+    - " &#34aeeb• &7Amount: &#03c6fc512"
+    - " &#34aeeb• &7Progress: &#03c6fc{farming:progress}&8/&#03c6fc512"
+    - " &#34aeeb• &7Reward: &#03c6fc250 MageEXP"
+  lore-started:
+    - ""
+    - "&#03c6fcQuest Started"
+  type: "SUGAR_CANE"
+
+rewards:
+  - "alonsolevel addexp {player} 250 true true"
+
+placeholders:
+  description: "&7Farming &#34aeeb512"
+  progress: " &#34aeeb| &#34aeeb{farming:progress}&8/&#34aeeb512"
+
+options:
+  category: "farming"
+  repeatable: false
+  requires:
+    - "farming8p5"
+  cooldown:
+    enabled: false
+    time: 1440
+  sort-order: 48

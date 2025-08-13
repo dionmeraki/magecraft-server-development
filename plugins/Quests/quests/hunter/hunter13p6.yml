@@ -1,0 +1,37 @@
+tasks:
+  hunter:
+    type: "mobkilling"
+    mob: SLIME
+    amount: 256
+display:
+  name: "&#03c6fcHunter &8⇢ &7(Slime) #6"
+  lore-normal:
+    - ""
+    - "&#03c6fcQuest Info"
+    - " &#34aeeb• &7Action: &#03c6fcKill"
+    - " &#34aeeb• &7Item: &#03c6fcSlime"
+    - " &#34aeeb• &7Amount: &#03c6fc256"
+    - " &#34aeeb• &7Progress: &#03c6fc{hunter:progress}&8/&#03c6fc256"
+    - " &#34aeeb• &7Reward: &#03c6fc250 MageEXP"
+  lore-started:
+    - ""
+    - "&#03c6fcQuest Started"
+  type: "PLAYER_HEAD"
+  owner-base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjFhZmZkMzFlZmMzN2JhODRmNTAxODczOTRkODY4ODM0NGNjZDA2Y2RjOTI2ZGRmY2YyZGYxMTY5ODZkY2E5In19fQ=="
+
+rewards:
+  - "alonsolevel addexp {player} 250 true true"
+
+placeholders:
+  description: "&7Kill &#34aeeb256"
+  progress: " &#34aeeb| &#34aeeb{hunter:progress}&8/&#34aeeb256"
+
+options:
+  category: "hunter"
+  repeatable: false
+  requires:
+    - "hunter13p5"
+  cooldown:
+    enabled: false
+    time: 1440
+  sort-order: 78
