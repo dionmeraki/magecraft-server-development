@@ -1,0 +1,92 @@
+panels:
+  glows:
+    perm: default
+    rows: 1
+    title: '&8Glowss'
+    empty: GRAY_STAINED_GLASS_PANE
+    commands:
+    - glows
+    item:
+      '0':
+        material: END_CRYSTAL
+        stack: 1
+        name: '<rainbow>Rainbow Glow'
+        lore:
+        - '&8Exclusive Magecraft Plus &8Glow'
+        - ''
+        - '&fThis adds a glow around your body'
+        - '&fand makes you stick out!'
+        - ''
+        - '&eClick to enable this glow'
+        commands:
+        - glow color rainbow
+        - cpc
+      '1':
+        material: PURPLE_CONCRETE
+        stack: 1
+        name: '&5Purple Glow'
+        lore:
+        - '&8Found in crates'
+        - ''
+        - '&fThis adds a glow around your body'
+        - '&fand makes you stick out!'
+        - ''
+        - '&eClick to enable this glow'
+        commands:
+        - glow color dark_purple
+        - cpc
+      '2':
+        material: YELLOW_CONCRETE
+        stack: 1
+        name: '&eYellow Glow'
+        lore:
+        - '&8Found in crates'
+        - ''
+        - '&fThis adds a glow around your body'
+        - '&fand makes you stick out!'
+        - ''
+        - '&eClick to enable this glow'
+        commands:
+        - glow color yellow
+        - cpc
+      '8':
+        material: BARRIER
+        stack: 1
+        name: '&cClear Glow'
+        lore:
+        - '&8Clear your glow'
+        - ''
+        - '&eClick to disable your glow'
+        commands:
+        - cpc
+        - op= glow disable %cp-player-name%
+    floodgate: 
+            simple: 'Glows add a cool glow around your body and make you stick out!'
+            '0':
+                text: '&cR&6a&ei&an&9b&1o&5w &cG&6l&eo&aw'
+                commands:
+                - 'glow color rainbow'
+                icon:
+                    type: PATH
+                    texture: 'textures/items/end_crystal.png'
+            '1':
+                text: '&5Purple Glow'
+                commands:
+                - 'glow color dark_purple'
+                icon:
+                    type: PATH
+                    texture: 'textures/blocks/concrete_purple.png'
+            '2':
+                text: '&eYellow Glow'
+                commands:
+                - 'glow color yellow'
+                icon:
+                    type: PATH
+                    texture: 'textures/blocks/concrete_yellow.png'
+            '3':
+                text: '&cClear Glow'
+                commands:
+                - 'op= glow disable %cp-player-name%'
+                icon:
+                    type: PATH
+                    texture: 'textures/blocks/barrier.png'

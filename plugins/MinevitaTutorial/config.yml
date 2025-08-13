@@ -1,0 +1,9 @@
+sqlite-path: "data.db"
+
+# This will rotate between all the available tutorials and for each interval, send a notification for one of the tutorials
+notifications:
+  interval-seconds: 600
+  action-bar: "&6&lTUTORIAL &e(%completed_steps%/%total_steps%) steps completed! &7(/%command%)"
+  message: "&6&lTUTORIAL &e(%completed_steps%/%total_steps%) steps completed! &7(/%command%)"
+  always-regions:
+    - "spawn"
